@@ -1,0 +1,4 @@
+3
+druid d 1 2
+ork b 3 4
+slaver r 5 6

@@ -1,0 +1,272 @@
+Murder --------
+Attacker: ork Ork_1 59 92
+Killed: slaver Slaver_3 52 99
+
+Murder --------
+Attacker: ork Ork_1 37 65
+Killed: slaver Slaver_14 7 91
+
+Murder --------
+Attacker: ork Ork_2 35 99
+Killed: ork Ork_4 97 76
+
+Murder --------
+Attacker: ork Ork_3 74 0
+Killed: slaver Slaver_2 0 24
+
+Murder --------
+Attacker: ork Ork_3 85 59
+Killed: slaver Slaver_5 32 9
+
+Murder --------
+Attacker: ork Ork_3 80 99
+Killed: slaver Slaver_17 88 8
+
+Murder --------
+Attacker: ork Ork_4 56 69
+Killed: ork Ork_2 19 0
+
+Murder --------
+Attacker: ork Ork_4 83 97
+Killed: ork Ork_11 45 83
+
+Murder --------
+Attacker: slaver Slaver_4 30 48
+Killed: druid Druid_6 68 38
+
+Murder --------
+Attacker: slaver Slaver_6 14 29
+Killed: druid Druid_0 35 37
+
+Murder --------
+Attacker: slaver Slaver_7 82 0
+Killed: druid Druid_8 49 44
+
+Murder --------
+Attacker: slaver Slaver_7 90 0
+Killed: druid Druid_9 81 52
+
+Murder --------
+Attacker: ork Ork_7 49 28
+Killed: ork Ork_10 50 32
+
+Murder --------
+Attacker: ork Ork_7 46 90
+Killed: druid Druid_13 36 12
+
+Murder --------
+Attacker: ork Ork_9 99 22
+Killed: slaver Slaver_11 40 88
+
+Murder --------
+Attacker: ork Ork_9 98 0
+Killed: druid Druid_10 21 37
+
+Murder --------
+Attacker: ork Ork_10 20 0
+Killed: ork Ork_7 95 92
+
+Murder --------
+Attacker: ork Ork_10 0 0
+Killed: druid Druid_13 72 27
+
+Murder --------
+Attacker: slaver Slaver_12 99 84
+Killed: druid Druid_11 83 48
+
+Murder --------
+Attacker: slaver Slaver_17 50 17
+Killed: druid Druid_5 97 42
+
+Murder --------
+Attacker: slaver Slaver_18 90 87
+Killed: druid Druid_1 38 57
+
+Murder --------
+Attacker: ork Ork_0 34 33
+Killed: ork Ork_6 14 80
+
+Murder --------
+Attacker: ork Ork_2 26 73
+Killed: druid Druid_4 10 38
+
+Murder --------
+Attacker: ork Ork_2 49 98
+Killed: ork Ork_15 28 51
+
+Murder --------
+Attacker: ork Ork_3 71 5
+Killed: druid Druid_0 0 52
+
+Murder --------
+Attacker: ork Ork_4 66 42
+Killed: slaver Slaver_6 47 29
+
+Murder --------
+Attacker: ork Ork_6 3 84
+Killed: ork Ork_0 67 82
+
+Murder --------
+Attacker: slaver Slaver_7 55 88
+Killed: druid Druid_7 41 48
+
+Murder --------
+Attacker: slaver Slaver_7 59 70
+Killed: druid Druid_8 39 83
+
+Murder --------
+Attacker: ork Ork_7 14 19
+Killed: druid Druid_1 26 60
+
+Murder --------
+Attacker: ork Ork_7 58 0
+Killed: slaver Slaver_17 0 78
+
+Murder --------
+Attacker: ork Ork_10 7 44
+Killed: druid Druid_3 72 48
+
+Murder --------
+Attacker: ork Ork_10 27 1
+Killed: druid Druid_12 99 95
+
+Murder --------
+Attacker: slaver Slaver_12 95 83
+Killed: druid Druid_7 35 71
+
+Murder --------
+Attacker: ork Ork_13 98 62
+Killed: slaver Slaver_18 21 14
+
+Murder --------
+Attacker: ork Ork_14 43 85
+Killed: druid Druid_13 70 48
+
+Murder --------
+Attacker: ork Ork_15 90 56
+Killed: ork Ork_2 0 16
+
+Murder --------
+Attacker: ork Ork_0 66 42
+Killed: ork Ork_2 36 9
+
+Murder --------
+Attacker: ork Ork_0 99 90
+Killed: ork Ork_15 47 56
+
+Murder --------
+Attacker: ork Ork_2 56 0
+Killed: ork Ork_0 99 0
+
+Murder --------
+Attacker: ork Ork_3 84 25
+Killed: slaver Slaver_12 80 57
+
+Murder --------
+Attacker: ork Ork_4 8 0
+Killed: slaver Slaver_6 28 62
+
+Murder --------
+Attacker: ork Ork_4 11 15
+Killed: slaver Slaver_19 48 0
+
+Murder --------
+Attacker: slaver Slaver_4 79 80
+Killed: druid Druid_6 45 43
+
+Murder --------
+Attacker: ork Ork_5 91 11
+Killed: slaver Slaver_9 42 70
+
+Murder --------
+Attacker: ork Ork_5 71 0
+Killed: slaver Slaver_10 91 12
+
+Murder --------
+Attacker: ork Ork_6 69 77
+Killed: druid Druid_4 59 69
+
+Murder --------
+Attacker: slaver Slaver_7 51 86
+Killed: druid Druid_8 9 66
+
+Murder --------
+Attacker: ork Ork_7 0 37
+Killed: slaver Slaver_11 90 27
+
+Murder --------
+Attacker: ork Ork_7 15 83
+Killed: slaver Slaver_17 89 39
+
+Murder --------
+Attacker: ork Ork_8 36 0
+Killed: slaver Slaver_15 97 68
+
+Murder --------
+Attacker: ork Ork_9 87 14
+Killed: slaver Slaver_18 36 27
+
+Murder --------
+Attacker: ork Ork_10 48 57
+Killed: slaver Slaver_0 54 89
+
+Murder --------
+Attacker: ork Ork_12 41 98
+Killed: druid Druid_3 53 24
+
+Murder --------
+Attacker: ork Ork_12 26 45
+Killed: druid Druid_13 84 78
+
+Murder --------
+Attacker: slaver Slaver_17 0 57
+Killed: druid Druid_1 37 97
+
+Murder --------
+Attacker: ork Ork_13 99 62
+Killed: slaver Slaver_18 99 97
+
+Murder --------
+Attacker: ork Ork_1 26 55
+Killed: slaver Slaver_8 22 26
+
+Murder --------
+Attacker: ork Ork_2 0 52
+Killed: druid Druid_4 3 10
+
+Murder --------
+Attacker: ork Ork_4 82 70
+Killed: slaver Slaver_17 33 0
+
+Murder --------
+Attacker: ork Ork_5 66 10
+Killed: slaver Slaver_9 44 57
+
+Murder --------
+Attacker: slaver Slaver_7 56 23
+Killed: druid Druid_8 43 48
+
+Murder --------
+Attacker: ork Ork_10 38 0
+Killed: druid Druid_3 34 95
+
+Murder --------
+Attacker: ork Ork_4 80 84
+Killed: druid Druid_3 87 75
+
+Murder --------
+Attacker: ork Ork_4 64 93
+Killed: slaver Slaver_11 35 51
+
+Murder --------
+Attacker: ork Ork_5 29 43
+Killed: slaver Slaver_8 80 39
+
+Murder --------
+Attacker: ork Ork_7 99 35
+Killed: druid Druid_2 13 32
+
+Murder --------
+Attacker: ork Ork_9 80 7
+Killed: slaver Slaver_19 46 11
+
